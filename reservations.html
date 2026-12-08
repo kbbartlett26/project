@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Put the name of the business and contact form  here</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Reservations page">
+<link href="styles/styles.css" rel="stylesheet">
+<link href="styles/tablestyles.css" rel="stylesheet">
+
+</head>
+<body>
+<div id="wrapper">
+  <header>
+      <h1> GM Society </h1>
+  </header>
+  <nav>
+  <ul> 
+    <li><a href="index.html">Home</a></li>
+	<li><a href="rooms/cadillac.html">Cadillac Compound</a></li>
+	<li><a href="rooms/chevrolet.html">Chevrolet Compound</a></li>
+	<li><a href="events/car_events.html">Car Events</a></li>
+	<li><a href="contact.html">Contact</a></li>
+	<li><a href="reservations.html">Reservations</a></li>
+  </ul>
+  </nav>
+  <main>
+  <h2>Reservation form </h2>
+<form action="#" method="post">
+
+    <table>
+        <tr>
+            <td>
+                <h3>Guest Information</h3>
+
+                <label for="fullname">Full Name *</label><br>
+                <input type="text" id="fullname" name="fullname" required>
+                <br><br>
+
+                <label for="email">Email *</label><br>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+
+                <label for="phone">Phone *</label><br>
+                <input type="tel" id="phone" name="phone" required>
+                <br><br>
+
+                <label for="guests">Number of Guests *</label><br>
+                <input type="number" id="guests" name="guests" min="1" required>
+            </td>
+
+            <td>
+                <h3>Reservation Details</h3>
+
+                <label for="checkin">Check-In *</label><br>
+                <input type="date" id="checkin" name="checkin" required>
+                <br><br>
+
+                <label for="checkout">Check-Out *</label><br>
+                <input type="date" id="checkout" name="checkout" required>
+                <br><br>
+
+                <label for="room">Select Room *</label><br>
+                <select id="room" name="room" required>
+                    <option value="">-- Choose a Room --</option>
+                    <option value="Cadillac Room">1. Cadillac Room (High End)</option>
+                    <option value="Chevrolet Room">2. Chevrolet Room (Lower End)</option>
+                </select>
+                <br><br>
+
+                <label for="requests">Special Requests</label><br>
+                <textarea id="requests" name="requests"></textarea>
+            </td>
+        </tr>
+    </table>
+
+    <br>
+    <button type="submit">Submit Reservation</button>
+
+</form>
+  
+  
+  </main>
+  <footer>
+   Copyright &copy; 2026 WebMaster
+  <a href="mailto:kbbartlett@amarillocollege.com">Kameron Bartlett</a>
+  </footer>
+</div>
+</body>
+</html>
