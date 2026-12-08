@@ -54,4 +54,30 @@ footer { background-color: #FFFFCC;
 	   font-size: small;
 	   font-style: italic;
 }
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+#map {
+    width: 100%;
+    max-width: 800px;
+    height: 400px;
+    border: 2px solid #555;
+    margin: 20px auto;
+}
 	  
+#countdown {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 300px;
+    border-radius: 10px;
+}
+
+#timer {
+    font-size: 16px;
+}
